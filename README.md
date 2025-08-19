@@ -124,9 +124,3 @@ This work is dedicated to supporting **biological research into cancer and novel
 We thank the developers of **YOLO, YOLOX, DeepSORT**, and **Ilastik** for their contributions to open science.
 
 ---
-
-## 📂 Repository Structure
-
-Since this repo focuses more on the **framework and results** than the full codebase, the uploaded materials include:
-
----
